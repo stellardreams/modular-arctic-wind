@@ -19,6 +19,12 @@ Where one of these rules conflicts with a general habit, this file wins.
    Both protected branches (`main` and `main-dev`) must still be present.
 3. **`--delete-branch` is only ever for throwaway branches** — `feat/*`, `fix/*`, `docs/*`, `ci/*` — and only once merged.
 4. **Never substitute another branch** for a missing protected one. Stop and ask.
+5. **Remote/Cloud Agent Promotion:** Without local GPG/SSH signing keys, open a PR from the existing protected `main-dev` to `main` and merge through GitHub only after `@genidma`'s explicit permission. Never create or substitute protected branches; if one is absent, stop and ask.
+   - lead implementation:
+       - Copilot, powered by Copilot SDK in VS Code
+   - supports:
+       - None
+   - 🤝 **Operator:** @genidma
 
 ---
 
@@ -34,3 +40,7 @@ Work specific to companion inventions — including **AMU** (Autonomous Modular 
 
 Applies to issue bodies, comments, and any checklist.
 An item may only change `- [ ]` → `- [x]` when **concrete execution or tool verification happened in the session**: command output observed, tests run (`./scripts/test_wind.sh`), file inspected on disk, API response confirmed.
+
+> 🤖 **Signed:** Copilot, powered by Copilot SDK in VS Code
+> ✏️ **Updated:** Added remote/cloud PR promotion guidance using the existing protected branches and explicit requester permission.
+> 📅 **Date/Time:** January 1, 2027 — 6:19 AM EST / 11:19 UTC
